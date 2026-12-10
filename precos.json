@@ -1,30 +1,30 @@
 {
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-10",
   "fonte": "Conab",
   "uf": "MT",
   "nivel": "produtor",
   "aviso": "Preços médios ao produtor em MT. Fonte: Conab. Reprodução permitida citando a fonte; proibida a comercialização.",
   "itens": {
     "boi": {
-      "preco": 343.83,
+      "preco": 368.18,
       "unidade": "@ 15 kg",
       "tipo": "mensal",
-      "referencia": "média 10/2026",
-      "fim": "2026-10-31"
+      "referencia": "média 11/2026",
+      "fim": "2026-11-30"
     },
     "milho": {
-      "preco": 49.84,
+      "preco": 45.09,
       "unidade": "sc 60 kg",
       "tipo": "mensal",
-      "referencia": "média 10/2026",
-      "fim": "2026-10-31"
+      "referencia": "média 11/2026",
+      "fim": "2026-11-30"
     },
     "soja": {
-      "preco": 141.69,
+      "preco": 137.92,
       "unidade": "sc 60 kg",
       "tipo": "mensal",
-      "referencia": "média 10/2026",
-      "fim": "2026-10-31"
+      "referencia": "média 11/2026",
+      "fim": "2026-11-30"
     }
   }
 }
